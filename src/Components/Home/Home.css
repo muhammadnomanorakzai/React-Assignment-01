@@ -1,0 +1,34 @@
+.her-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../../assets/images/corporate-team-meeting-stockcake.jpg");
+  background-size: cover; /* makes it cover full area */
+  background-position: center;
+  width: 100%;
+  height: 70vh; /* full screen height */
+}
+
+.home-section {
+  margin-top: 2rem;
+}
+.home-section h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: darkcyan;
+}
+
+@media (max-width: 720px) {
+  .her-section {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #f8f8f8; /* Fallback color */
+  }
+}
+
+@media (max-width: 480px) {
+  .her-section {
+    height: 40vh;
+  }
+}

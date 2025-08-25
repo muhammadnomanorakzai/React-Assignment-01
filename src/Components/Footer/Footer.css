@@ -1,0 +1,51 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.main-container {
+  background-color: darkcyan;
+  color: lightcyan;
+}
+
+.sit-footer {
+  color: lightcyan;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 2rem;
+  align-items: center;
+}
+
+.page-links {
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-links ul li {
+  list-style-type: none;
+  cursor: pointer;
+  padding: 0.2rem 0.2rem;
+}
+.page-links ul li:hover {
+  color: lightcyan;
+  text-decoration: underline;
+}
+
+.contact-info p {
+  cursor: pointer;
+  padding: 0.2rem 0.2rem;
+}
+.contact-info p:hover {
+  cursor: pointer;
+  color: lightcyan;
+  text-decoration: underline;
+}
+
+.company-logo h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
